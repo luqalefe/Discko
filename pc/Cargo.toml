@@ -13,7 +13,7 @@ sala = { path = "sala" }
 som = { path = "som" }
 nuvem = { path = "nuvem" }
 egui = { version = "0.38", default-features = false }
-eframe = { version = "0.38", default-features = false, features = ["glow", "wayland", "x11", "default_fonts"] }
+eframe = { version = "0.38", default-features = false, features = ["glow", "wayland", "x11", "default_fonts", "links", "clipboard"] }
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp"] }
 
 [profile.release]
