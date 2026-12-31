@@ -13,7 +13,7 @@ Um toca-discos aconchegante pro seu segundo monitor. Mostra num vinil o que est�
 | | Baixar |
 |---|---|
 | **Windows** 10 ou 11 | [Instalador](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Windows-Setup.exe) · [zip portátil](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Windows-Portable.zip) |
-| **macOS** 14 ou mais novo, chip Apple | [Discko.dmg](https://github.com/yagodaoud/Discko/releases/latest/download/Discko.dmg) |
+| **macOS** 14 ou mais novo, chip Apple ou Intel | [Discko.dmg](https://github.com/yagodaoud/Discko/releases/latest/download/Discko.dmg) |
 | **Linux** x86-64 | [AppImage](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-x86_64.AppImage) · [.deb](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-amd64.deb) · [tar.gz](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-x86_64.tar.gz) |
 
 O app não tem certificado pago, então o sistema avisa na primeira vez:

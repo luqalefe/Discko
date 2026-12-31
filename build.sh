@@ -4,7 +4,10 @@ set -e
 cd "$(dirname "$0")"
 A=build/Discko.app/Contents
 rm -rf build/Discko.app; mkdir -p $A/MacOS $A/Resources
-swiftc -O -swift-version 5 -target "$(uname -m)-apple-macos14.0" nativo/*.swift -o $A/MacOS/Discko
+# um executável só, para os Macs com chip Apple e com Intel
+T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
+for c in arm64 x86_64; do swiftc -O -swift-version 5 -module-name Discko -target $c-apple-macos14.0 nativo/*.swift -o "$T/$c"; done
+lipo -create "$T/arm64" "$T/x86_64" -output $A/MacOS/Discko
 cp -R nativo/img $A/Resources/; cp icone/Discko.icns $A/Resources/
 cat > $A/Info.plist <<'P'
 <?xml version="1.0" encoding="UTF-8"?>
@@ -14,8 +17,8 @@ cat > $A/Info.plist <<'P'
 <key>CFBundleName</key><string>Discko</string>
 <key>CFBundleExecutable</key><string>Discko</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0.2</string>
-<key>CFBundleVersion</key><string>3</string>
+<key>CFBundleShortVersionString</key><string>1.0.3</string>
+<key>CFBundleVersion</key><string>4</string>
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>CFBundleDevelopmentRegion</key><string>en</string>
 <key>CFBundleLocalizations</key><array><string>en</string><string>pt-BR</string></array>

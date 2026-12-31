@@ -13,7 +13,7 @@ A cozy turntable for your second monitor. It shows what's playing on your comput
 | | Download |
 |---|---|
 | **Windows** 10 or 11 | [Installer](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Windows-Setup.exe) · [portable zip](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Windows-Portable.zip) |
-| **macOS** 14 or later, Apple Silicon | [Discko.dmg](https://github.com/yagodaoud/Discko/releases/latest/download/Discko.dmg) |
+| **macOS** 14 or later, Apple Silicon or Intel | [Discko.dmg](https://github.com/yagodaoud/Discko/releases/latest/download/Discko.dmg) |
 | **Linux** x86-64 | [AppImage](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-x86_64.AppImage) · [.deb](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-amd64.deb) · [tar.gz](https://github.com/yagodaoud/Discko/releases/latest/download/Discko-Linux-x86_64.tar.gz) |
 
 The app isn't signed with a paid certificate, so your system will warn you the first time:
